@@ -2308,7 +2308,7 @@ footer {
   display: flex;
   align-items: center;
   text-decoration: none;
-  gap: 10px;
+  gap: 6px;
 }
 
 picture {
@@ -2327,22 +2327,19 @@ picture {
   flex-direction: column;
   align-items: flex-start;
   padding-top: 1px;
-  margin-left: 3px;
+  margin-left: 0;
   gap: 2px;
 }
 
 .brand-wordmark {
   width: auto;
-  height: 15px;
+  height: 17px;
   display: block;
 }
 
 .brand-tagline {
   display: block;
-  background: linear-gradient(100deg, var(--yellow) 0%, #7fdca8 52%, var(--cyan) 100%);
-  background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
+  color: #c9f6ff;
   font-family: var(--font-body);
   font-size: 9px;
   font-weight: 700;
