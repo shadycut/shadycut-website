@@ -2294,8 +2294,14 @@ footer {
 }
 
 .site-header .nav-beta-link:hover,
-.site-header .nav-beta-link:focus-visible {
+.site-header .nav-beta-link:focus-visible,
+.site-header .mobile-menu-panel nav a.nav-beta-link:hover,
+.site-header .mobile-menu-panel nav a.nav-beta-link:focus-visible {
   background: var(--sc-cyan-300);
+  color: var(--sc-text-on-accent);
+}
+
+.site-header .mobile-menu-panel nav a.nav-beta-link {
   color: var(--sc-text-on-accent);
 }
 
