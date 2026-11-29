@@ -2344,7 +2344,7 @@ picture {
   color: transparent;
   -webkit-text-fill-color: transparent;
   font-family: var(--font-body);
-  font-size: 10px;
+  font-size: 9px;
   font-weight: 700;
   line-height: 1;
   letter-spacing: .01em;
