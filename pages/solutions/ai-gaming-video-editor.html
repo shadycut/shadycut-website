@@ -143,7 +143,7 @@
   <link rel="stylesheet" href="/assets/css/styles.css">
 </head>
 
-<body class="content-page article-page landing-page">
+<body class="content-page article-page landing-page landing-art-magic">
   <!-- BEGIN AUTO-GENERATED COMPONENT header: edit components/header.html -->
   <header class="site-shell site-header">
     <a class="brand" href="/" aria-label="ShadyCut home">
@@ -194,30 +194,7 @@
     </header>
 
     <div class="site-shell">
-      <dl class="content-meta article-meta landing-meta" aria-label="Page details">
-        <div>
-          <dt>Published</dt>
-          <dd><time datetime="2026-11-30">November 30, 2026</time></dd>
-        </div>
-        <div>
-          <dt>Last reviewed</dt>
-          <dd><time datetime="2026-11-30">November 30, 2026</time></dd>
-        </div>
-        <div>
-          <dt>Product status</dt>
-          <dd>Private beta, in development</dd>
-        </div>
-        <div>
-          <dt>Reading time</dt>
-          <dd data-reading-time>—</dd>
-        </div>
-      </dl>
-      <figure class="article-featured-media editorial-media">
-        <picture>
-          <source srcset="assets/landing/ai-gaming-video-editor-hero.webp" type="image/webp">
-          <img src="assets/landing/ai-gaming-video-editor-hero.jpg" alt="Conceptual flow diagram: hours of gameplay footage, session understanding, a story, and an editable first cut. Illustration, not a product screenshot." width="1600" height="900" fetchpriority="high" decoding="async">
-        </picture>
-      </figure>
+      <p class="article-meta landing-byline" aria-label="Page details"><span>Last reviewed <time datetime="2026-11-30">November 30, 2026</time></span><span data-reading-time>—</span><span>Private beta</span></p>
     </div>
 
     <article class="site-shell content-body editorial-content" aria-labelledby="article-title">
@@ -234,6 +211,15 @@
 
       <h2>Three kinds of “AI gaming video editor”</h2>
       <p>The phrase covers very different tools, and mixing them up is how people end up disappointed. This table summarises what each says about itself on its own site (checked November 30, 2026).</p>
+      <figure class="media-rotator" data-count="4">
+        <div class="media-rotator-stage">
+          <div class="media-rotator-slide" style="--i:0"><picture><source srcset="assets/home/pipeline-01.webp" type="image/webp"><img src="assets/home/pipeline-01.jpg" alt="A creator talking over a long gaming session" loading="lazy" decoding="async"></picture></div>
+          <div class="media-rotator-slide" style="--i:1"><picture><source srcset="assets/home/pipeline-02.webp" type="image/webp"><img src="assets/home/pipeline-02.jpg" alt="Moments from the session linked into a story" loading="lazy" decoding="async"></picture></div>
+          <div class="media-rotator-slide" style="--i:2"><picture><source srcset="assets/home/pipeline-03.webp" type="image/webp"><img src="assets/home/pipeline-03.jpg" alt="Choosing the strongest moments" loading="lazy" decoding="async"></picture></div>
+          <div class="media-rotator-slide" style="--i:3"><picture><source srcset="assets/home/pipeline-04.webp" type="image/webp"><img src="assets/home/pipeline-04.jpg" alt="An editable timeline ready to finish" loading="lazy" decoding="async"></picture></div>
+        </div>
+        <figcaption>Long session in, editable first cut out. Four moves.</figcaption>
+      </figure>
       <div class="table-scroll">
         <table>
           <thead><tr><th scope="col">Kind</th><th scope="col">Typical job</th><th scope="col">Examples</th><th scope="col">Good fit when…</th></tr></thead>
@@ -259,10 +245,19 @@
 
       <h2>Why gaming footage isn’t generic video</h2>
       <p>A “knock” in Arena Breakout, a character pull in Genshin Impact and a monument key in Rust all mean something specific, and only to someone who knows the game. A generic video model sees a gun, a menu or a loot screen. The game-specific part is what we call <strong>Game Intelligence</strong>: per-game knowledge, called Game Profiles, that interprets terminology, locations, items and events. It’s why the same loud moment can matter a lot in one session and not at all in another.</p>
+      <ul class="media-trio">
+        <li><picture><source srcset="assets/home/real-examples-breakout.webp" type="image/webp"><img src="assets/home/real-examples-breakout.jpg" alt="Tactical shooter scene" loading="lazy" decoding="async"></picture><span>Quiet, then chaos</span></li>
+        <li><picture><source srcset="assets/home/real-examples-genshin.webp" type="image/webp"><img src="assets/home/real-examples-genshin.jpg" alt="Fantasy action scene" loading="lazy" decoding="async"></picture><span>Big moments, big visuals</span></li>
+        <li><picture><source srcset="assets/home/real-examples-rust.webp" type="image/webp"><img src="assets/home/real-examples-rust.jpg" alt="Survival scene" loading="lazy" decoding="async"></picture><span>Long stretches, one that matters</span></li>
+      </ul>
       <p>We don’t publish how Game Profiles work inside. What you can check is which games have one and how deep it goes: the <a href="/games/">supported games page</a> lists each game with its tier (Supported, Partially supported or Experimental).</p>
 
       <h2>What ShadyCut does today</h2>
       <p>The idea is simple: the streamer’s speech is the story spine, and gameplay and game context are the evidence.</p>
+      <div class="media-split">
+        <div class="media-split-art"><picture><source srcset="assets/landing/m-nodes.webp" type="image/webp"><img src="assets/landing/m-nodes.jpg" alt="One session branching into several candidate clips" loading="lazy" decoding="async"></picture></div>
+        <div class="media-split-copy"><p class="media-eyebrow">Understand first</p><h3>Read the session. Then suggest.</h3><p>ShadyCut takes in speech, gameplay and context before proposing anything, then hands you a timeline you can keep editing.</p></div>
+      </div>
       <ul>
         <li>Analyses a long gaming recording: what is said, what happens in the game and how the session develops. See <a href="/how-it-works/">How It Works</a>.</li>
         <li>Looks for a story in the session (goal, problems, decisions, setbacks, payoff) instead of collecting loud moments.</li>
@@ -339,12 +334,33 @@
         <summary>Can I use ShadyCut today?</summary>
         <p>ShadyCut is in private beta. Anyone can apply, and applications are reviewed manually to cover different games and creator styles. It is not first come, first served.</p>
       </details>
-      <aside class="editorial-callout" aria-label="Review note">
-        <h2>When this page was checked</h2>
-        <p>Competitor descriptions come from each vendor’s own public pages and are reported as the vendor’s claims; we have not benchmarked these products against ShadyCut on the same footage. Product information last reviewed: November 30, 2026. ShadyCut is evolving quickly, so details here can go out of date; the dates above show when this page was last actually checked.</p>
-      </aside>
-      <section class="page-sources" aria-labelledby="sources">
-        <h2 id="sources">Sources</h2>
+      <section class="related-cards" aria-labelledby="keep-exploring">
+        <h2 id="keep-exploring">Keep exploring</h2>
+        <ul class="related-grid">
+        <li><a class="related-card" href="/solutions/arena-breakout-video-editor/">
+          <span class="related-card-thumb"><picture><source srcset="assets/landing/arena-breakout-video-editor-thumb.webp" type="image/webp"><img src="assets/landing/arena-breakout-video-editor-thumb.jpg" alt="" loading="lazy" decoding="async" width="640" height="360"></picture></span>
+          <span class="related-card-body"><strong>Arena Breakout video editor</strong><span>our Supported game, with real session examples</span></span>
+        </a></li>
+        <li><a class="related-card" href="/guides/ai-gaming-highlights-vs-story-driven-editing/">
+          <span class="related-card-thumb"><picture><source srcset="assets/landing/ai-gaming-highlights-vs-story-driven-editing-thumb.webp" type="image/webp"><img src="assets/landing/ai-gaming-highlights-vs-story-driven-editing-thumb.jpg" alt="" loading="lazy" decoding="async" width="640" height="360"></picture></span>
+          <span class="related-card-body"><strong>Highlights vs story-driven editing</strong><span>two questions you can ask your footage</span></span>
+        </a></li>
+        <li><a class="related-card" href="/guides/turn-gameplay-into-youtube-videos/">
+          <span class="related-card-thumb"><picture><source srcset="assets/landing/turn-gameplay-into-youtube-videos-thumb.webp" type="image/webp"><img src="assets/landing/turn-gameplay-into-youtube-videos-thumb.jpg" alt="" loading="lazy" decoding="async" width="640" height="360"></picture></span>
+          <span class="related-card-body"><strong>Turn gameplay into YouTube videos</strong><span>the decisions before the cut</span></span>
+        </a></li>
+        <li><a class="related-card" href="/guides/premiere-pro-gaming-workflow/">
+          <span class="related-card-thumb"><picture><source srcset="assets/landing/premiere-pro-gaming-workflow-thumb.webp" type="image/webp"><img src="assets/landing/premiere-pro-gaming-workflow-thumb.jpg" alt="" loading="lazy" decoding="async" width="640" height="360"></picture></span>
+          <span class="related-card-body"><strong>Premiere Pro gaming workflow</strong><span>what the editable timeline contains</span></span>
+        </a></li>
+        <li><a class="related-card" href="/features/">
+          <span class="related-card-thumb"><picture><source srcset="assets/home/pipeline-04.webp" type="image/webp"><img src="assets/home/pipeline-04.jpg" alt="" loading="lazy" decoding="async" width="640" height="360"></picture></span>
+          <span class="related-card-body"><strong>ShadyCut features</strong><span>everything ShadyCut is built around</span></span>
+        </a></li>
+        </ul>
+      </section>
+      <details class="page-sources">
+        <summary>Sources</summary>
         <ol>
         <li><a href="/how-it-works/">ShadyCut: How It Works</a></li>
         <li><a href="/games/">ShadyCut: Supported games</a></li>
@@ -357,17 +373,8 @@
         <li><a href="https://www.capcut.com/tools/desktop-ai-power" rel="noopener noreferrer">CapCut Desktop AI features</a> — viewed Nov 30, 2026</li>
         <li><a href="https://aquaedits.com/" rel="noopener noreferrer">AquaEdits</a> — viewed Nov 30, 2026</li>
         </ol>
-      </section>
-      <section aria-labelledby="keep-exploring">
-        <h2 id="keep-exploring">Keep exploring</h2>
-        <ul>
-        <li><a href="/solutions/arena-breakout-video-editor/">Arena Breakout video editor</a> — our Supported game, with real session examples</li>
-        <li><a href="/guides/ai-gaming-highlights-vs-story-driven-editing/">AI gaming highlights vs story-driven editing</a> — two questions you can ask your footage</li>
-        <li><a href="/guides/turn-gameplay-into-youtube-videos/">How to turn gameplay into YouTube videos</a> — the decisions before the cut</li>
-        <li><a href="/guides/premiere-pro-gaming-workflow/">Premiere Pro gaming workflow</a> — what the editable timeline contains</li>
-        <li><a href="/features/">Features</a> — everything ShadyCut is built around</li>
-        </ul>
-      </section>
+      </details>
+      <p class="page-foot">Published <time datetime="2026-11-30">November 30, 2026</time> · Last reviewed <time datetime="2026-11-30">November 30, 2026</time>. Competitor descriptions come from each vendor’s own public pages and are reported as the vendor’s claims; we have not benchmarked these products against ShadyCut on the same footage. ShadyCut is in private beta and changes quickly, so details can go out of date.</p>
     </article>
   </main>
 
@@ -406,6 +413,7 @@
   <!-- END AUTO-GENERATED COMPONENT footer -->
   <script src="components/loader.js"></script>
   <script src="components/article-meta.js"></script>
+  <script src="components/media-motion.js"></script>
 </body>
 
 </html>
