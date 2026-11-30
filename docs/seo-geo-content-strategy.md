@@ -91,3 +91,39 @@ Crawler policy: `robots.txt` allows all user agents and disallows only `/templat
 - Re-review competitor pages at least quarterly or when a vendor changes pricing/features; update "Last reviewed" **only** when the content was actually re-checked. Each page keeps its dates in two places (visible meta row and JSON-LD). Competitor pages state their review date in the table header and the review note.
 - Re-verify game-support wording whenever `/games/` changes.
 - Next candidates: AI Twitch VOD editor (once the honest source story is settled), CapCut guide ("when CapCut is enough, when it is not"), extraction-shooter editing, story-driven editing vs highlights, finding the best moments in a long session, Resolve/other editors when supported, the 13h/29-raid session as a full case study (needs an owner-approved narrative), and a game-by-game page once ARC Raiders or Rust profiles mature.
+
+## 9. Future expansion workstream: Creator Playbook (proposed, not implemented)
+
+Status: **idea stage. No pages, content type, routes or navigation exist for this.** Revisit only after the first nine pages are reviewed and published. Owner direction: Nov 30, 2026.
+
+### Purpose
+Genuine editorial and content-creation knowledge for gamers and streamers, useful before anyone uses ShadyCut. Written by and for experienced gamers and creators in the Shady voice, not corporate marketing. Pages must stand on their own as good advice; ShadyCut appears as context, never as the point.
+
+### Candidate topics
+| Topic | Main concepts | Pillar |
+|---|---|---|
+| One gaming session, seven different video ideas | output types, content ideation, editorial perspectives | Creative direction |
+| Find your gaming content style | creator identity, personal editing preferences | Creative direction |
+| Define your signature content format | recurring formats, consistent video style | Quality |
+| How to turn your livestream into a story | storytelling, creative direction | Creative direction |
+| Not every kill deserves a highlight | quality over quantity, audience engagement | Quality |
+| What makes a great gaming video hook? | audience engagement, storytelling | Quality |
+| One raid, multiple stories | editorial perspectives, content ideation | Creative direction |
+| Stop creating random content | recurring formats, consistent style | Time, Quality |
+| Teach your AI editor your content style | personal preferences, Creator Intelligence (vision) | Creative direction |
+| From streamer to storyteller | creator identity, storytelling | Creative direction |
+
+Several overlap (for example the two "one session, many ideas" topics and the two style topics). Before building, merge to fewer, stronger pages, in line with the repository's "fewer, stronger pages" rule. Existing pages already cover parts of this ground (gameplay to YouTube guide, Shorts ideas, highlights vs story) and should be linked rather than duplicated.
+
+### Creator Intelligence guardrails
+- Creator Intelligence (learning a creator's preferences and adapting editorial suggestions) is a **long-term vision**. It is labelled "Vision / where we're heading" wherever it appears and is never described as available, in beta or in testing.
+- No claims that ShadyCut learns, remembers or personalizes today. No invented examples of personalization output.
+- "Teach your AI editor your content style" is written first as a tool-agnostic exercise (define your style on paper, brief any editor with it); the ShadyCut vision is a short closing section.
+- Any ShadyCut capability stated must match the current-versus-vision rules in section 6.
+
+### Before implementation
+1. Owner approves topic list and merges.
+2. Decide the content type and URL pattern (for example `/playbook/<slug>/`) and whether it needs an index page; add it through `CONTENT_TYPES` only after approval.
+3. Reuse the landing-page template, Published and Last reviewed dates, and the three-pillar strip.
+4. Only real evidence: public case studies and the approved aggregate session figures. No invented creator quotes, audience numbers or benchmarks.
+5. Add to the sitemap and footer only on publication.
