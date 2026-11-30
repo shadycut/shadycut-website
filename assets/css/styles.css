@@ -5084,3 +5084,5 @@ picture {
   .landing-page .editorial-content .media-rotator-slide { animation: none; }
   .landing-page .editorial-content .media-rotator-slide:first-child { opacity: 1; }
 }
+
+.landing-page .editorial-content .compare-note { margin: -12px 0 24px; color: var(--sc-text-subtle); font-size: 13px; line-height: 1.5; }
