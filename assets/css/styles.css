@@ -4871,3 +4871,83 @@ picture {
     gap: 18px;
   }
 }
+
+/* Landing pages: the three ShadyCut pillars and aggregate session figures. */
+.landing-page .editorial-content .pillar-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 1.5rem 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.landing-page .editorial-content .pillar-strip li {
+  margin: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--sc-line);
+  border-top: 3px solid var(--sc-cyan-500);
+  border-radius: var(--sc-radius-lg);
+  background: var(--sc-violet-850);
+}
+
+.landing-page .editorial-content .pillar-strip li:nth-child(2) { border-top-color: var(--sc-purple-500); }
+.landing-page .editorial-content .pillar-strip li:nth-child(3) { border-top-color: var(--sc-magenta-500); }
+
+.landing-page .editorial-content .pillar-strip strong {
+  display: block;
+  font-family: var(--sc-font-mono);
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--sc-text-muted);
+}
+
+.landing-page .editorial-content .pillar-strip span {
+  display: block;
+  margin-top: 4px;
+  color: var(--sc-text);
+  font-weight: 600;
+}
+
+.landing-page .editorial-content .stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 1.25rem 0 .75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.landing-page .editorial-content .stat-grid li {
+  margin: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--sc-line);
+  border-radius: var(--sc-radius-lg);
+  background: var(--sc-space-900);
+}
+
+.landing-page .editorial-content .stat-grid b {
+  display: block;
+  font-family: var(--sc-font-display, inherit);
+  font-size: 1.9rem;
+  line-height: 1.1;
+  color: var(--sc-cyan-300);
+}
+
+.landing-page .editorial-content .stat-grid span {
+  display: block;
+  margin-top: 4px;
+  font-size: .92rem;
+  color: var(--sc-text-muted);
+}
+
+.landing-page .editorial-content .stat-note {
+  font-size: .88rem;
+  color: var(--sc-text-subtle);
+}
+
+@media (max-width: 760px) {
+  .landing-page .editorial-content .pillar-strip { grid-template-columns: 1fr; }
+  .landing-page .editorial-content .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
