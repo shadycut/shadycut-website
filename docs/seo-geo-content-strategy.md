@@ -1,6 +1,6 @@
 # ShadyCut organic growth, SEO and GEO content strategy
 
-Status: first batch of six evergreen pages. Research and facts last reviewed **November 30, 2026**.
+Status: first batch of nine evergreen pages (six original plus three added after owner review). Research and facts last reviewed **November 30, 2026**.
 Scope: website repository only. No Studio, engine, backend or Admin changes.
 
 ## 1. Positioning guardrails
@@ -33,6 +33,13 @@ Search-intent finding: platform and "alternative" queries are crowded by AquaEdi
 
 Keyword data: **no volumes, difficulty scores or traffic estimates are used**; none were available from a reliable source in this workstream. Keyword targets below are intent hypotheses to validate in Google Search Console after indexing.
 
+## 1b. Voice and pillars (owner direction, Nov 30, 2026)
+
+- Keep the Shady voice: direct, confident, creator-first ("Play more. Edit less."). Be accurate without sounding apologetic.
+- Lead with creator problems, current value and the future vision. Do not turn pages into lists of unsupported features. Limits appear once, plainly (editable timeline by design, Premiere Pro first, private beta) and in FAQ answers, not as long "does not do" tables.
+- Every page shows the three pillars in a strip under the opening answer: **Time** (Give gamers their time back), **Creative direction** (Help creators discover content ideas), **Quality** (Help creators make content worth publishing).
+- Future capabilities (Shorts, multiple outputs, Creator Intelligence) appear only as labelled "Where we're heading". Nothing implies automated Shorts exist today.
+
 ## 3. Selected pages (batch 1)
 
 | # | URL | Type | Primary intent / keyword | Secondary |
@@ -43,6 +50,11 @@ Keyword data: **no volumes, difficulty scores or traffic estimates are used**; n
 | 4 | `/guides/premiere-pro-gaming-workflow/` | Workflow guide | "AI gaming video editor for Premiere Pro" | editable XML timeline, gameplay first cut |
 | 5 | `/alternatives/opus-clip-alternative-for-gaming/` | Alternative | "Opus Clip alternative for gaming" | clips vs full video |
 | 6 | `/alternatives/eklipse-alternative-for-gaming/` | Alternative | "Eklipse alternative" | AI gaming highlights vs story-driven editing |
+| 7 | `/alternatives/capcut-alternative-for-gaming/` | Alternative (different approach) | "CapCut alternative for gaming creators" | cut-first vs decide-first editing |
+| 8 | `/guides/gaming-shorts-ideas-from-gameplay/` | Guide | "gaming Shorts ideas from gameplay" | find Shorts ideas in long sessions, creative discovery |
+| 9 | `/guides/ai-gaming-highlights-vs-story-driven-editing/` | Guide | "AI gaming highlights vs story-driven editing" | highlights vs story, why highlight generators fail |
+
+Why the three additions are justified: CapCut is the largest general-purpose tool gaming creators already use, so a "different approach to the same problem" page captures real comparison intent without claiming equivalence. Shorts discovery is the most common follow-up question to every long-video page and the clearest bridge to the creative-discovery vision. Highlights vs story is the core product argument and gives the clip-tool pages one canonical page to link to.
 
 Information architecture: three new evergreen content types (`solutions`, `alternatives`, `guides`) handled by the existing route/sitemap generators (one-line addition to `CONTENT_TYPES`). They are **not** News items and have no index pages (no empty category pages). Primary navigation is unchanged; a compact "Explore" row is added to the shared footer.
 
@@ -62,7 +74,7 @@ Information architecture: three new evergreen content types (`solutions`, `alter
 | Genshin session → Odette story, first-cut draft, ~month of iteration | `/case-studies/from-an-odette-pull-to-a-complete-story` (Sep 5, 2026) | Public, approved |
 | ABI profile from a 3h+ recording; 10 raid attempts reconstructed; distinguishes raid / lobby / results / replay | `/updates/shadycut-development-update-october-2026` (Oct 16, 2026) | Public |
 | Premiere import steps, `editable_timeline.xml`, sequences, no generated transitions/music | `/articles/how-to-import-shadycut-xml-into-adobe-premiere-pro` (Nov 29, 2026) | Public |
-| **13h07m source / 29 raids / 18 successful / 100 states / 28-minute proposal** | Not found in this repository or any public page | **Unverified, deliberately not published.** Publish only after the owner confirms an approved source and anonymisation. |
+| 13h 07m source recording (47,246 s); 29 raids detected (18 successful, 11 failed); 100 screen-state segments (raid, lobby, results); proposed story of 28:00 in 6 chapters; 37 flagged spoken-reaction moments (10 disbelief, 12 strong language, 15 chat references) | Report-Lab approved v1.0 (frozen, approved Nov 29, 2026), read-only; session processed Nov 2026 | **Verified against saved session data and approved by the owner for public aggregate use.** Published as aggregate figures only; tester identity, internal paths, model/token details and implementation specifics are excluded. The 28 minutes is a proposed story, not a finished video and not a time-saved claim. |
 
 ## 6. Current capability versus future vision
 
@@ -76,6 +88,6 @@ Crawler policy: `robots.txt` allows all user agents and disallows only `/templat
 
 ## 8. Maintenance and expansion
 
-- Re-review competitor pages at least quarterly or when a vendor changes pricing/features; update "Last reviewed" **only** when the content was actually re-checked. Each page keeps its dates in two places (visible meta row and JSON-LD) plus a `<!-- review -->` comment listing what to re-verify.
+- Re-review competitor pages at least quarterly or when a vendor changes pricing/features; update "Last reviewed" **only** when the content was actually re-checked. Each page keeps its dates in two places (visible meta row and JSON-LD). Competitor pages state their review date in the table header and the review note.
 - Re-verify game-support wording whenever `/games/` changes.
-- Next candidates: AI Twitch VOD editor (once the honest source story is settled), CapCut guide ("when CapCut is enough, when it is not"), extraction-shooter editing, story-driven editing vs highlights, finding the best moments in a long session, Resolve/other editors when supported, the 13h/29-raid session as a case study once approved.
+- Next candidates: AI Twitch VOD editor (once the honest source story is settled), CapCut guide ("when CapCut is enough, when it is not"), extraction-shooter editing, story-driven editing vs highlights, finding the best moments in a long session, Resolve/other editors when supported, the 13h/29-raid session as a full case study (needs an owner-approved narrative), and a game-by-game page once ARC Raiders or Rust profiles mature.
