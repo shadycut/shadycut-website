@@ -4954,7 +4954,7 @@ picture {
 
 /* Evergreen landing pages, round 2: artwork-backed header, inline media blocks,
    compact byline and footnotes, and reusable related-content cards. */
-.landing-page main { position: relative; isolation: isolate; }
+.landing-page main { position: relative; isolation: isolate; overflow-x: clip; }
 .landing-page main::before {
   content: "";
   position: absolute;
