@@ -4709,3 +4709,165 @@ picture {
 .editorial-content .step-shot { margin: 1.6rem 0 2rem; }
 .editorial-content .step-shot img { display: block; width: auto; max-width: 100%; height: auto; margin-inline: auto; border: 1px solid var(--sc-line); border-radius: var(--sc-radius-lg); }
 .editorial-content .step-shot figcaption { margin-top: .6rem; font-size: .9rem; color: var(--editorial-muted, var(--sc-text-muted)); text-align: center; }
+
+/* Evergreen landing pages: solutions, guides and alternatives.
+   Reuses the article layout; adds a four-item meta row, status labels,
+   comparison tables, source lists and the footer "Explore" row. */
+.content-meta.article-meta.landing-meta {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.landing-page .content-meta.article-meta.landing-meta dd {
+  overflow-wrap: anywhere;
+}
+
+.landing-page .editorial-content .table-scroll {
+  margin: 28px 0;
+  overflow-x: auto;
+  border: 1px solid var(--editorial-line);
+  border-radius: var(--sc-radius-lg);
+}
+
+.landing-page .editorial-content table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.landing-page .editorial-content :is(th, td) {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--editorial-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.landing-page .editorial-content thead th {
+  color: var(--sc-text);
+  background: rgba(46, 42, 75, .45);
+  font-family: var(--sc-font-display);
+}
+
+.landing-page .editorial-content tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+
+.landing-page .editorial-content tbody th {
+  color: var(--sc-text);
+  font-weight: 600;
+}
+
+.landing-page .editorial-content figure.landing-figure {
+  margin: 32px 0;
+}
+
+.landing-page .editorial-content figure.landing-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--editorial-line);
+  border-radius: var(--sc-radius-lg);
+}
+
+.landing-page .editorial-content figcaption {
+  margin-top: 10px;
+  color: var(--sc-text-subtle);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.landing-page .editorial-content .status-label {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 1px 9px;
+  border: 1px solid var(--sc-line-strong);
+  border-radius: var(--sc-radius-pill);
+  color: var(--sc-cyan-300);
+  font-family: var(--sc-font-mono);
+  font-size: 12px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.landing-page .editorial-content .status-label.is-dev { color: var(--sc-yellow-300); }
+.landing-page .editorial-content .status-label.is-vision { color: var(--sc-purple-300); }
+.landing-page .editorial-content .status-label.is-no { color: var(--sc-text-muted); }
+
+.landing-page .editorial-content .page-sources ol {
+  font-size: 15px;
+}
+
+.landing-page .editorial-content details {
+  margin: 12px 0;
+  padding: 14px 18px;
+  border: 1px solid var(--editorial-line);
+  border-radius: var(--sc-radius-lg);
+}
+
+.landing-page .editorial-content summary {
+  color: var(--sc-text);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.landing-page .editorial-content details[open] summary {
+  margin-bottom: 8px;
+}
+
+.footer-explore {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  padding: 28px 0 4px;
+  font-size: 13px;
+}
+
+.footer-explore h2 {
+  margin: 0 0 10px;
+  color: var(--sc-text-subtle);
+  font-family: var(--sc-font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.footer-explore ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-explore a {
+  color: var(--sc-text-muted);
+  text-decoration: none;
+}
+
+.footer-explore a:hover,
+.footer-explore a:focus-visible {
+  color: var(--sc-cyan-500);
+}
+
+@media (max-width: 760px) {
+  .content-meta.article-meta.landing-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .content-meta.article-meta.landing-meta > div:nth-child(odd) {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .content-meta.article-meta.landing-meta > div:nth-child(n + 3) {
+    border-top: 1px solid var(--sc-line);
+  }
+
+  .footer-explore {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}

@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const ORIGIN = 'https://shadycut.com';
-const CONTENT_TYPES = ['articles', 'case-studies', 'updates'];
+const CONTENT_TYPES = ['articles', 'case-studies', 'updates', 'solutions', 'alternatives', 'guides'];
 
 function attributes(tag) {
   const result = {};
