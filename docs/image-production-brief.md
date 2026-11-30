@@ -8,7 +8,7 @@ Drop the finished files into any folder and tell me the path. I will resize, con
 
 Use this block at the start of every prompt:
 
-> STYLE: premium cyberpunk gaming concept art, painterly digital illustration with cinematic lighting, dark environment (deep navy and near-black violet), neon rim light in cyan (#22d3ee), violet (#8b5cf6) and magenta (#ec4899), with one small selective accent of Cyber Yellow (#facc15). Atmospheric haze, soft bloom, subtle film grain, high contrast, rich depth. Same family as a moody game key-art: night skies, misty forests, rain-slick neon cities, glowing HUD-less light effects.
+> STYLE: premium cyberpunk gaming concept art, painterly digital illustration with cinematic lighting, dark environment (near-black violet space #080a16 and deep navy), neon rim light in Electric Cyan (#00d9ff), Cyber Purple (#8b5cf6) and Neon Magenta (#ff168f), with one small selective accent of Cyber Yellow (#ffd34d). Restrained and premium, not cluttered. Atmospheric haze, soft bloom, subtle film grain, high contrast, rich depth. Same family as a moody game key-art: night skies, misty forests, rain-slick neon cities, glowing HUD-less light effects.
 
 Use this block at the end of every prompt (or in the negative-prompt field):
 
