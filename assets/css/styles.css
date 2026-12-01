@@ -494,6 +494,20 @@ h2 .headline-emphasis {
   color: var(--sc-text-muted);
 }
 
+/* Homepage brand headline: one line on desktop, two lines on mobile. */
+@media (min-width: 761px) {
+  .hero-grid h1 {
+    max-width: none;
+    font-size: clamp(56px, 7.4vw, 96px);
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .hero-grid h1 br {
+    display: none;
+  }
+}
+
 .hero-steps {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
