@@ -2394,6 +2394,8 @@ picture {
   width: auto;
   height: 22px;
   display: block;
+  /* The wordmark artwork includes the slash below the letters. Shift it so the letters, not the slash, sit on the optical centre line. */
+  transform: translateY(16.6%);
 }
 
 /* ---------------------------------------------------------------
