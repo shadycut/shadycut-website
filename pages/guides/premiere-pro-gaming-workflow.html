@@ -5,8 +5,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <base href="/">
-  <meta name="description" content="How ShadyCut fits a Premiere Pro workflow: a proposed gameplay edit delivered as an editable XML timeline, what it contains, and how to open it.">
-  <title>AI Gaming Video Editor for Premiere Pro: The ShadyCut Workflow - ShadyCut</title>
+  <meta name="description" content="Turn gameplay recordings into editable Premiere Pro timelines with ShadyCut. Explore the XML import workflow, proposed cuts and creative editing options.">
+  <title>AI Gaming Video Editor for Premiere Pro | ShadyCut</title>
   <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
   <link rel="icon" type="image/png" href="assets/logo/favicon.png">
@@ -16,8 +16,8 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://shadycut.com/guides/premiere-pro-gaming-workflow/">
-  <meta property="og:title" content="AI Gaming Video Editor for Premiere Pro: The ShadyCut Workflow - ShadyCut">
-  <meta property="og:description" content="How ShadyCut fits a Premiere Pro workflow: a proposed gameplay edit delivered as an editable XML timeline, what it contains, and how to open it.">
+  <meta property="og:title" content="AI Gaming Video Editor for Premiere Pro | ShadyCut">
+  <meta property="og:description" content="Turn gameplay recordings into editable Premiere Pro timelines with ShadyCut. Explore the XML import workflow, proposed cuts and creative editing options.">
   <!-- BEGIN AUTO-GENERATED SOCIAL IMAGE -->
   <meta property="og:image" content="https://shadycut.com/assets/landing/premiere-pro-gaming-workflow-hero.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -30,8 +30,8 @@
   <meta property="article:published_time" content="2026-11-30">
   <meta property="article:modified_time" content="2026-11-30">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AI Gaming Video Editor for Premiere Pro: The ShadyCut Workflow - ShadyCut">
-  <meta name="twitter:description" content="How ShadyCut fits a Premiere Pro workflow: a proposed gameplay edit delivered as an editable XML timeline, what it contains, and how to open it.">
+  <meta name="twitter:title" content="AI Gaming Video Editor for Premiere Pro | ShadyCut">
+  <meta name="twitter:description" content="Turn gameplay recordings into editable Premiere Pro timelines with ShadyCut. Explore the XML import workflow, proposed cuts and creative editing options.">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -39,8 +39,8 @@
     {
       "@type": "Article",
       "@id": "https://shadycut.com/guides/premiere-pro-gaming-workflow/#article",
-      "headline": "AI Gaming Video Editor for Premiere Pro: The ShadyCut Workflow",
-      "description": "How ShadyCut fits a Premiere Pro workflow: a proposed gameplay edit delivered as an editable XML timeline, what it contains, and how to open it.",
+      "headline": "AI Gaming Video Editor for Premiere Pro",
+      "description": "Turn gameplay recordings into editable Premiere Pro timelines with ShadyCut. Explore the XML import workflow, proposed cuts and creative editing options.",
       "datePublished": "2026-11-30",
       "dateModified": "2026-11-30",
       "image": [
@@ -84,42 +84,58 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Does ShadyCut work with Premiere Pro?",
+          "name": "Does ShadyCut work with Adobe Premiere Pro?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. ShadyCut exports an XML timeline that Premiere Pro imports with File → Import. It is Final Cut Pro 7-style XML (xmeml), not the .fcpxml format."
+            "text": "Yes. ShadyCut exports an editable XML timeline that you can import into Adobe Premiere Pro using File → Import."
           }
         },
         {
           "@type": "Question",
-          "name": "Does the XML file contain my video?",
+          "name": "Which XML format does ShadyCut use?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It contains editing instructions and references to your original recording. Premiere needs the original file and may ask you to relink it."
+            "text": "ShadyCut exports Final Cut Pro 7-style XML (xmeml), rather than the newer .fcpxml format."
           }
         },
         {
           "@type": "Question",
-          "name": "What will I see after importing?",
+          "name": "Does the XML file contain my gameplay recording?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Two sequences: 01 — PROPOSED CUT with gameplay on V1, editing notes on V2 and audio on A1, and 02 — FULL SESSION REVIEW with the whole recording in order."
+            "text": "No. The XML contains editing instructions and references to your original media. Premiere Pro needs access to the original recording and may ask you to relink it."
           }
         },
         {
           "@type": "Question",
-          "name": "Does ShadyCut add music, transitions or effects?",
+          "name": "What will I see after importing the XML?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Those are yours to add in Premiere. The notes on V2 are suggestions you can follow or remove."
+            "text": "You’ll find a proposed cut and a full-session review sequence. The proposed cut includes selected gameplay clips, audio and editing-note graphics."
           }
         },
         {
           "@type": "Question",
-          "name": "Does ShadyCut support DaVinci Resolve or other editors?",
+          "name": "Can I change the proposed edit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Premiere Pro is the supported editor today. Support for additional editing workflows is planned."
+            "text": "Yes. You can trim clips, rearrange scenes, remove editing notes and bring additional footage into your Premiere Pro timeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does ShadyCut automatically add music, transitions or effects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The current workflow provides an editable first cut that you can finish with your preferred music, transitions, effects and editing style."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does ShadyCut support DaVinci Resolve or other video editors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Adobe Premiere Pro is currently the supported editing workflow."
           }
         }
       ]
@@ -181,8 +197,8 @@
   <main id="top" class="content-detail article-detail">
     <header class="site-shell content-hero article-hero">
       <p class="eyebrow">GUIDE</p>
-      <h1 id="article-title">AI gaming video editor for Premiere Pro: keep your editor, skip the footage review</h1>
-      <p class="default-page-intro">No need to ditch Premiere Pro to get AI on your gameplay. ShadyCut does the footage review, drops an editable first cut on your timeline, and gets out of your way.</p>
+      <h1 id="article-title">AI gaming video editor for Premiere Pro</h1>
+      <p class="default-page-intro">Start with a proposed edit instead of hours of raw gameplay. ShadyCut brings your gaming session into Premiere Pro as an editable first cut.</p>
     </header>
 
     <div class="site-shell">
@@ -191,96 +207,133 @@
 
     <article class="site-shell content-body editorial-content" aria-labelledby="article-title">
       <aside class="editorial-callout" aria-label="Short answer">
-        <h2>The short answer</h2>
-        <p>ShadyCut delivers its proposed edit as an <strong>XML timeline that opens in Adobe Premiere Pro</strong>. The file holds editing instructions and references to your original recording. In Premiere you get a <strong>01 — PROPOSED CUT</strong> sequence, a <strong>02 — FULL SESSION REVIEW</strong> sequence, and editing-note graphics you can follow or delete.</p>
-        <p>It’s a first cut for you to finish: music, effects and final polish happen in your Premiere project, your way. Premiere Pro is the supported editor today, and ShadyCut is in private beta.</p>
+        <h2>From gameplay recording to Premiere Pro timeline</h2>
+        <p>Going through hours of gameplay, finding the right moments and putting them together can take longer than expected.</p>
+        <p>ShadyCut analyses your recording, including gameplay, speech and game-specific context, to propose a structured video.</p>
+        <p>The result is an editable XML timeline that you can import directly into Adobe Premiere Pro.</p>
+        <p>Instead of starting with an empty timeline, you have a proposed cut ready to review, adjust and finish.</p>
       </aside>
-      <ul class="pillar-strip" aria-label="What ShadyCut is for">
-        <li><strong>Time</strong><span>Give gamers their time back.</span></li>
-        <li><strong>Creative direction</strong><span>Help creators discover content ideas.</span></li>
-        <li><strong>Quality</strong><span>Help creators make content worth publishing.</span></li>
-      </ul>
 
-      <h2>The idea: AI does the groundwork, you finish the edit</h2>
-      <p>Most AI editing tools want to be the editor. ShadyCut doesn’t. Footage review (understanding a long session, finding the story, picking and ordering scenes) is where AI earns its keep. The finishing (pacing, humour, music, style) is where you’re better. So ShadyCut stops at an <strong>editable first cut</strong> and hands it to the editor you already use. Read why in <a href="/articles/why-shadycut-stops-before-the-final-edit">why ShadyCut stops before the final edit</a>.</p>
 
-      <h2>What lands in Premiere Pro</h2>
+      <h2>Start editing without starting from scratch</h2>
+      <p>Imagine finishing a long gaming session and opening Premiere Pro with the most relevant moments already arranged into a proposed video.</p>
+      <p>You can focus on reviewing the structure, adjusting the pacing and deciding how you want the final video to look and feel.</p>
+      <p>ShadyCut helps with the work that comes before those decisions: reviewing the recording, finding meaningful moments and connecting them into a proposed edit.</p>
+
+      <h2>What you get when you import the ShadyCut XML</h2>
       <figure class="landing-figure">
         <picture>
           <source srcset="assets/articles/premiere-xml-guide/06-timeline.webp" type="image/webp">
           <img src="assets/articles/premiere-xml-guide/06-timeline.jpg" alt="Premiere Pro workspace with the 01 — PROPOSED CUT sequence open, showing the V2 graphics track, V1 gameplay clips and A1 audio, and an editing-note graphic in the Program monitor" width="1914" height="965" loading="lazy" decoding="async">
         </picture>
-        <figcaption>A real screenshot from our import guide: a ShadyCut proposed cut open in Premiere Pro, with highlights added for the tutorial.</figcaption>
+        <figcaption>A ShadyCut proposed edit open in Adobe Premiere Pro. Highlights added for the tutorial.</figcaption>
       </figure>
-      <p>After importing <code>editable_timeline.xml</code>, the Project panel lists two sequences:</p>
+      <p>When you import the ShadyCut XML into Premiere Pro, you’ll find two sequences in your project.</p>
+      <h3>01 — PROPOSED CUT</h3>
+      <p>A proposed video built from selected moments in your original gameplay recording. This is where you can review the suggested structure, adjust individual scenes and continue editing.</p>
+      <h3>02 — FULL SESSION REVIEW</h3>
+      <p>Your full recording in chronological order, available if you want to bring additional footage into the proposed cut. You don’t need to search for another source file every time you want to revisit a moment that wasn’t included.</p>
       <figure class="media-figure is-narrow">
         <picture><source srcset="assets/landing/m-premiere-handoff.webp" type="image/webp"><img src="assets/landing/m-premiere-handoff.jpg" alt="Illustration of proposed story cards flowing into an editor timeline" loading="lazy" decoding="async"></picture>
-        <figcaption>Story cards in, editable timeline out.</figcaption>
+        <figcaption>From selected gameplay moments to an editable video timeline.</figcaption>
       </figure>
-      <ul>
-        <li><strong>01 — PROPOSED CUT</strong>: ShadyCut’s proposed edit. Start here.</li>
-        <li><strong>02 — FULL SESSION REVIEW</strong>: the whole recording in order, so you can bring back anything that was left out.</li>
-      </ul>
-      <p>In the proposed cut, V1 holds the gameplay clips, coloured by chapter. V2 holds one text graphic per segment with the chapter title and ShadyCut’s editing notes. A1 carries the recording’s audio. The notes are suggestions for you: follow them, change them or delete them.</p>
+      <h3>Understanding the timeline tracks</h3>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">Track</th><th scope="col">Contents</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">V2 — Editing notes</th><td>Chapter titles and suggested editing notes for individual segments</td></tr>
+            <tr><th scope="row">V1 — Gameplay</th><td>Selected clips from your original recording, organised and colour-coded by chapter</td></tr>
+            <tr><th scope="row">A1 — Audio</th><td>Audio from your recording</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The editing notes are there to help you understand the proposed structure. You can follow them, change them or remove them. All gameplay clips remain editable in Premiere Pro.</p>
 
       <h2>The workflow in five steps</h2>
-      <ol>
-        <li><strong>Record or stream</strong> as you normally would.</li>
-        <li><strong>ShadyCut analyses the session</strong> and proposes a story-driven edit. Processing is currently around 15–20 minutes for most streams (<a href="/faq/">FAQ</a>).</li>
-        <li><strong>Import the XML</strong> into Premiere Pro with the normal File → Import command. ShadyCut writes Final Cut Pro 7-style XML, which Premiere imports directly. Step-by-step: <a href="/articles/how-to-import-shadycut-xml-into-adobe-premiere-pro/">how to import ShadyCut XML into Adobe Premiere Pro</a>.</li>
-        <li><strong>Review before changing anything.</strong> Play the proposed cut, read the notes, and pull anything missing back from the full-session sequence.</li>
-        <li><strong>Edit it your way.</strong> Trim, reorder, remove the note graphics, add music and effects, then export from Premiere as usual.</li>
-      </ol>
-      <p>Good to know: the XML holds instructions and file references, not video, so Premiere needs your original recording and may ask you to relink it.</p>
+      <h3>1. Record your gameplay</h3>
+      <p>Stream or record your gaming session as you normally would. Keep the original recording available for editing.</p>
+      <h3>2. Analyse your recording with ShadyCut</h3>
+      <p>ShadyCut reviews your gameplay, speech and session context before preparing a proposed edit.</p>
+      <h3>3. Import the XML into Premiere Pro</h3>
+      <p>Open your Premiere Pro project and select File → Import. Choose the XML file exported by ShadyCut. If Premiere Pro cannot locate your original recording automatically, relink the media when prompted.</p>
+      <p>For detailed instructions, follow our guide to <a href="/articles/how-to-import-shadycut-xml-into-adobe-premiere-pro/">importing ShadyCut XML into Adobe Premiere Pro</a>.</p>
+      <p><strong>Good to know:</strong> the XML file contains editing instructions and references to your original recording, not the video itself. Keep your original media available so Premiere Pro can access it.</p>
+      <h3>4. Review the proposed cut</h3>
+      <p>Watch the proposed video and review the editing notes. If you want to include additional gameplay, you can revisit the full-session sequence.</p>
+      <h3>5. Finish your video</h3>
+      <p>Adjust the pacing, reorder scenes, remove unwanted footage and add your music, captions, transitions or effects. When you’re happy with the result, export your video from Premiere Pro.</p>
       <div class="media-split is-flip">
         <div class="media-split-art"><picture><source srcset="assets/landing/m-premiere-session.webp" type="image/webp"><img src="assets/landing/m-premiere-session.jpg" alt="Illustration of a grid of session moments above a row of glowing markers" loading="lazy" decoding="async"></picture></div>
-        <div class="media-split-copy"><p class="media-eyebrow">Two sequences</p><h3>The proposed cut, and the whole session beside it.</h3><p>Import gives you the proposed cut plus a full-session review, so you can pull back anything the proposal left out.</p></div>
+        <div class="media-split-copy"><p class="media-eyebrow">Creative control</p><h3>Change the cut without losing access to your footage.</h3><p>Want to include an earlier fight, extend a conversation or change the opening? Revisit your original session and bring the moments you need into your edit.</p><p>The proposed cut is your starting point, not a restriction.</p></div>
       </div>
 
-      <h2>Why an editable timeline matters for gaming</h2>
-      <p>Gameplay edits are full of judgement calls: how long to hold a setup, whether a failed attempt stays, whether the intro needs a voiceover. A locked, rendered “AI video” takes those calls away. A timeline keeps them with you. When one creator asked why an intro felt long in a ShadyCut cut, the answer was that room had been left on purpose for the editor to add context. The goal is to save editing time, not replace the editor.</p>
+      <h2>Make the video your own</h2>
+      <p>Every gaming creator edits differently.</p>
+      <p>Some like fast cuts and competitive gameplay. Others prefer longer conversations, tactical breakdowns, funny moments or a more cinematic approach. With an editable timeline, you can adapt the proposed video to the content you want to create.</p>
+      <p>For example, you can:</p>
+      <ul>
+        <li>Change the opening to feature a stronger gameplay moment.</li>
+        <li>Give a funny conversation more room to breathe.</li>
+        <li>Bring back an earlier scene that provides useful context.</li>
+        <li>Shorten downtime between fights.</li>
+        <li>Add a voiceover, music, graphics or effects.</li>
+      </ul>
+      <p>You have the flexibility to make those decisions within your existing Premiere Pro workflow.</p>
+
+      <h2>From a 13-hour recording to a proposed edit</h2>
+      <p>In one Arena Breakout session, ShadyCut analysed 13 hours and 7 minutes of gameplay and proposed a 28-minute video organised into six chapters.</p>
       <figure class="media-figure is-report">
-        <picture><source srcset="assets/landing/r-glance.webp" type="image/webp"><img src="assets/landing/r-glance.jpg" alt="ShadyCut director report: 13h 07m source and a 28 minute proposed edit" loading="lazy" decoding="async"></picture>
-        <figcaption>From a recent report: source length against the proposed edit.</figcaption>
+        <picture><source srcset="assets/landing/r-glance.webp" type="image/webp"><img src="assets/landing/r-glance.jpg" alt="Director report from a ShadyCut report prototype: 13h 07m source recording against a 28 minute proposed edit" loading="lazy" decoding="async"></picture>
+        <figcaption>Original recording length compared with the proposed edit from a real gaming session (report prototype).</figcaption>
       </figure>
-      <p>For a feel of the scale this works at, see the <a href="/solutions/arena-breakout-video-editor/">Arena Breakout page</a>, where a 13-hour session became a 28-minute proposed story in six chapters.</p>
-      <p>Edit gameplay in Premiere Pro and tired of footage review? You can <a href="https://forms.gle/9vZ9CsDaMhSVNfme8" target="_blank" rel="noopener noreferrer">apply for the private beta</a>. Other editors are planned.</p>
+      <p>The proposed video gives the creator a structured starting point while keeping the original footage available for further editing. Read more about <a href="/solutions/arena-breakout-video-editor/">the Arena Breakout session and its results</a>.</p>
+      <p class="stat-note">Figures are from an anonymised Arena Breakout session analysed in November 2026. The proposed duration does not represent a finished rendered video or measured editing time saved.</p>
+      <p>Already editing your gaming videos in Premiere Pro? See how ShadyCut fits into your next video project. <a href="https://forms.gle/9vZ9CsDaMhSVNfme8" target="_blank" rel="noopener noreferrer">Apply for the ShadyCut private beta</a>.</p>
 
       <h2 id="faq">Frequently asked questions</h2>
       <details>
-        <summary>Does ShadyCut work with Premiere Pro?</summary>
-        <p>Yes. ShadyCut exports an XML timeline that Premiere Pro imports with File → Import. It is Final Cut Pro 7-style XML (xmeml), not the .fcpxml format.</p>
+        <summary>Does ShadyCut work with Adobe Premiere Pro?</summary>
+        <p>Yes. ShadyCut exports an editable XML timeline that you can import into Adobe Premiere Pro using File → Import.</p>
       </details>
       <details>
-        <summary>Does the XML file contain my video?</summary>
-        <p>No. It contains editing instructions and references to your original recording. Premiere needs the original file and may ask you to relink it.</p>
+        <summary>Which XML format does ShadyCut use?</summary>
+        <p>ShadyCut exports Final Cut Pro 7-style XML (xmeml), rather than the newer .fcpxml format.</p>
       </details>
       <details>
-        <summary>What will I see after importing?</summary>
-        <p>Two sequences: 01 — PROPOSED CUT with gameplay on V1, editing notes on V2 and audio on A1, and 02 — FULL SESSION REVIEW with the whole recording in order.</p>
+        <summary>Does the XML file contain my gameplay recording?</summary>
+        <p>No. The XML contains editing instructions and references to your original media. Premiere Pro needs access to the original recording and may ask you to relink it.</p>
       </details>
       <details>
-        <summary>Does ShadyCut add music, transitions or effects?</summary>
-        <p>No. Those are yours to add in Premiere. The notes on V2 are suggestions you can follow or remove.</p>
+        <summary>What will I see after importing the XML?</summary>
+        <p>You’ll find a proposed cut and a full-session review sequence. The proposed cut includes selected gameplay clips, audio and editing-note graphics.</p>
       </details>
       <details>
-        <summary>Does ShadyCut support DaVinci Resolve or other editors?</summary>
-        <p>Premiere Pro is the supported editor today. Support for additional editing workflows is planned.</p>
+        <summary>Can I change the proposed edit?</summary>
+        <p>Yes. You can trim clips, rearrange scenes, remove editing notes and bring additional footage into your Premiere Pro timeline.</p>
+      </details>
+      <details>
+        <summary>Does ShadyCut automatically add music, transitions or effects?</summary>
+        <p>No. The current workflow provides an editable first cut that you can finish with your preferred music, transitions, effects and editing style.</p>
+      </details>
+      <details>
+        <summary>Does ShadyCut support DaVinci Resolve or other video editors?</summary>
+        <p>Adobe Premiere Pro is currently the supported editing workflow.</p>
       </details>
       <section class="related-cards" aria-labelledby="keep-exploring">
         <h2 id="keep-exploring">Keep exploring</h2>
         <ul class="related-grid">
         <li><a class="related-card" href="/solutions/ai-gaming-video-editor/">
           <span class="related-card-thumb"><picture><source srcset="assets/landing/ai-gaming-video-editor-thumb.webp" type="image/webp"><img src="assets/landing/ai-gaming-video-editor-thumb.jpg" alt="" loading="lazy" decoding="async" width="640" height="360"></picture></span>
-          <span class="related-card-body"><strong>AI gaming video editor</strong><span>where ShadyCut fits among the tools</span></span>
+          <span class="related-card-body"><strong>AI gaming video editor</strong><span>Discover how ShadyCut analyses gaming sessions.</span></span>
         </a></li>
         <li><a class="related-card" href="/guides/turn-gameplay-into-youtube-videos/">
           <span class="related-card-thumb"><picture><source srcset="assets/landing/turn-gameplay-into-youtube-videos-thumb.webp" type="image/webp"><img src="assets/landing/turn-gameplay-into-youtube-videos-thumb.jpg" alt="" loading="lazy" decoding="async" width="640" height="360"></picture></span>
-          <span class="related-card-body"><strong>Turn gameplay into YouTube videos</strong><span>the process around the timeline</span></span>
+          <span class="related-card-body"><strong>Turn gameplay into YouTube videos</strong><span>Find your content ideas and build better gaming videos.</span></span>
         </a></li>
         <li><a class="related-card" href="/features/">
           <span class="related-card-thumb"><picture><source srcset="assets/landing/features-thumb.webp" type="image/webp"><img src="assets/landing/features-thumb.jpg" alt="" loading="lazy" decoding="async" width="640" height="360"></picture></span>
-          <span class="related-card-body"><strong>ShadyCut features</strong><span>editable first cut and editorial context</span></span>
+          <span class="related-card-body"><strong>ShadyCut features</strong><span>Explore the tools available in ShadyCut.</span></span>
         </a></li>
         </ul>
       </section>
